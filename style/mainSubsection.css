@@ -255,7 +255,7 @@ MADE ON EARTH BY HUMANS */
 }
 
 .file-icon:hover .file-animation-part {
-    transform: perspective(75em) rotateY(30deg) translateZ(5em) translateY(1.4em) rotateX(-30deg);
+    transform: perspective(75em) rotateY(30deg) translateZ(6em) rotateX(-30deg) translateY(1.5em);
 }
 
 #file-modal {
