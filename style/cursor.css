@@ -54,3 +54,7 @@ MADE ON EARTH BY HUMANS */
     font-size: 1px;
     color: #ffffff00;
 }
+
+.clickable {
+    cursor: none;
+}

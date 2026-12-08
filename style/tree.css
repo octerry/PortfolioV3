@@ -1,0 +1,86 @@
+/* Coucou toi qui regarde dans le code
+
+
+/‾‾‾‾‾\ /‾‾‾‾‾] [‾‾‾‾‾‾‾‾] |‾‾‾‾‾] |‾‾‾‾‾\ |‾‾‾‾‾\ \‾‾\  /‾‾/
+| |‾| | | |‾‾‾   ‾‾|  |‾‾  | |‾‾‾  |     | |     |  \  \/  /
+| | | | | |        |  |    |  ___] |     / |     /   \    /
+| |_| | | |___     |  |    | |___  | |\ \  | |\ \     |  |
+\_____/ \_____]    |__|    |_____] |_| \_\ |_| \_\    |__|
+MADE ON EARTH BY HUMANS */
+
+/* =============== 404 ================== */
+#main-tree {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    background: radial-gradient(circle at var(--background-x-percentage) var(--background-y-percentage), var(--background-color1) 0%, var(--background-color2) 100%);
+}
+
+#title-tree {
+    font-size: 3rem;
+    font-family: "Momo Trust Display";
+    font-weight: 200;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.subtitle-line-tree {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 80dvw;
+}
+
+.subtitle-line-tree hr {
+    flex: 1 1;
+    margin-left: 1rem;
+    border: 1px #fff3 solid;
+}
+
+.subtitle-tree {
+    font-family: "Intel One Mono";
+    font-size: 1rem;
+    font-weight: 100;
+    color: #fff;
+
+    border: 1px #fff6 solid;
+    border-radius: .5rem;
+    padding: .2rem .5rem;
+}
+
+.tree-line {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    width: 80dvw;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+.tree-cell {
+    text-align: center;
+    text-decoration: none;
+
+    transition: .2s filter ease-out, .2s transform ease-out;
+}
+
+.tree-cell:hover {
+    filter: drop-shadow(0 0 1rem #fff3);
+    transform: scale(1.1);
+}
+
+.tree-cell img {
+    width: 6rem;
+    height: 6rem;
+}
+
+.tree-cell h4 {
+    font-family: "Momo Trust Sans";
+    font-weight: 400;
+    font-family: 1rem;
+}
