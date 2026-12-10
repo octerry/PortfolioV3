@@ -1,0 +1,81 @@
+/* Coucou toi qui regarde dans le code
+
+
+/‾‾‾‾‾\ /‾‾‾‾‾] [‾‾‾‾‾‾‾‾] |‾‾‾‾‾] |‾‾‾‾‾\ |‾‾‾‾‾\ \‾‾\  /‾‾/
+| |‾| | | |‾‾‾   ‾‾|  |‾‾  | |‾‾‾  |     | |     |  \  \/  /
+| | | | | |        |  |    |  ___] |     / |     /   \    /
+| |_| | | |___     |  |    | |___  | |\ \  | |\ \     |  |
+\_____/ \_____]    |__|    |_____] |_| \_\ |_| \_\    |__|
+MADE ON EARTH BY HUMANS */
+
+/* =============== CV ================== */
+#main-cv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-height: none;
+    min-height: 100%;
+    overflow-y: scroll;
+
+    background: radial-gradient(circle at var(--background-x-percentage) var(--background-y-percentage), var(--background-color1) 0%, var(--background-color2) 100%);
+}
+
+#title-cv {
+    font-size: 3rem;
+    font-family: "Momo Trust Display";
+    font-weight: 200;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#subsection-cv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 2rem;
+}
+
+.cell-cv {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    text-decoration: none;
+}
+
+.cell-cv:hover .image-cv {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 5px #fff9);
+}
+
+.subtitle-cv {
+    font-family: "IBM Plex Mono";
+    font-weight: 300;
+
+    text-align: center;
+}
+
+.image-cv {
+    width: 15rem;
+
+    transition: .2s transform ease-out, .2s filter ease-in;
+}
+
+.description-cv {
+    font-family: "IBM Plex Mono";
+    font-weight: 300;
+    font-size: .8rem;
+
+    width: 15rem;
+}
+
+@media (max-width: 555px) {
+    .image-cv {
+        width: 35dvw;
+    }
+    .description-cv {
+        width: 35dvw;
+    }
+}
